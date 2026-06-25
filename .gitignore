@@ -1,0 +1,21 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/*.log
+backend/*firebase-adminsdk*.json
+
+# Flutter / Frontend
+doorstep/build/
+doorstep/.dart_tool/
+doorstep/.idea/
+doorstep/android/.gradle/
+doorstep/android/local.properties
+doorstep/android/key.properties
+doorstep/**/*.keystore
+doorstep/**/*.jks
+doorstep/**/GeneratedPluginRegistrant.java
+doorstep/android/app/google-services.json
+
+# General
+.DS_Store
+references/
